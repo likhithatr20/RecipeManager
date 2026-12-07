@@ -27,6 +27,8 @@ const ALL_CUISINES = [
   'Vietnamese',
   'Other'
 ];
+  
+ 
 
 export const SearchableCuisineSelect = ({ value, onChange, includeAllOption = false }) => {
   const [isOpen, setIsOpen] = useState(false);

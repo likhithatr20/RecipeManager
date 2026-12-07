@@ -13,7 +13,7 @@ public class DataInitializer {
     @Bean
     public CommandLineRunner initAdmin(UserRepository userRepository, PasswordEncoder passwordEncoder) {
         return args -> {
-            // Seed default system admin if missing
+            
             if (!userRepository.existsByEmail("admin@recipe.com")) {
                 User admin = new User();
                 admin.setName("System Admin");

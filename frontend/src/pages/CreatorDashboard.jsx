@@ -46,7 +46,7 @@ export const Dashboard = () => {
     if (!ingredientName.trim()) return;
     setIngredientsList([...ingredientsList, { id: Date.now(), name: ingredientName.trim(), quantity: ingredientQty.trim() }]);
     setIngredientName('');
-    setIngredientQty('');
+    setIngredientQty(''); 
   };
 
   const handleRemoveIngredient = (id) => {
@@ -97,7 +97,7 @@ export const Dashboard = () => {
       const parsed = recipe.ingredients.split(',').map((item, idx) => ({
         id: Date.now() + idx,
         name: item.trim(),
-        quantity: ''
+        quantity: '' // Quantity is not stored separately, so we leave it empty
       }));
       setIngredientsList(parsed);
     } else {

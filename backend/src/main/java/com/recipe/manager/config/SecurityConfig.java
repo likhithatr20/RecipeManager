@@ -12,7 +12,7 @@ import org.springframework.security.web.SecurityFilterChain;
 @EnableWebSecurity
 public class SecurityConfig {
 
-    // THIS IS THE MISSING BEAN THAT CAUSED THE CRASH
+    
     @Bean
     public PasswordEncoder passwordEncoder() {
         return new BCryptPasswordEncoder();
@@ -28,6 +28,6 @@ public class SecurityConfig {
                 .anyRequest().authenticated()
             );
 
-        return http.build();
+        return http.build(); //all of the above are turned into a filter chain 
     }
 }

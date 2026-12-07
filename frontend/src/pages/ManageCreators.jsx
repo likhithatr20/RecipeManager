@@ -45,7 +45,7 @@ export const ManageCreators = () => {
           All Creators ({creators.length})
         </h2>
         <p style={{ margin: '0.25rem 0 0 0', color: '#6B7280', fontSize: '0.875rem' }}>
-          Manage creator accounts, view details, or enable/disable account permissions
+          Manage creator accounts by enable/disable account permissions
         </p>
       </div>
 
